@@ -1,0 +1,124 @@
+# ==============================================================================
+# WAYFINDER — .gitignore (Python / Django + React / Vite + Node.js)
+# ==============================================================================
+
+# --- Environment variables & secrets ---
+.env
+.env.*
+*.env
+!.env.example
+!*/.env.example
+!*.env.example
+
+# --- Sensitive credentials & certificates ---
+*.pem
+*.key
+*.crt
+*.csr
+*.p12
+*.pfx
+*.jks
+credentials.json
+client_secret*.json
+serviceAccountKey.json
+secrets.json
+secrets.yaml
+secrets.yml
+
+# --- Python virtual environments ---
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# --- Python cache, bytecode & packaging ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.installed.cfg
+pip-log.txt
+pip-delete-this-directory.txt
+.Python
+MANIFEST
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# --- Django local database & runtime outputs ---
+*.sqlite3
+*.sqlite3-journal
+*.db
+db.sqlite3
+staticfiles/
+collected_static/
+media/
+celerybeat-schedule
+celerybeat.pid
+
+# --- Node.js dependencies & caches ---
+node_modules/
+.pnp
+.pnp.js
+.npm/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.eslintcache
+.stylelintcache
+.vite/
+
+# --- Frontend & general build directories ---
+build/
+dist/
+dist-ssr/
+out/
+coverage/
+*.local
+*.tsbuildinfo
+
+# --- Logs ---
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+debug.log
+
+# --- IDE, editor & OS temporary files ---
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+*~
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# --- Temporary / backup files ---
+*.tmp
+*.temp
+*.bak
+*.orig
